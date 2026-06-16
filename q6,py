@@ -1,0 +1,13 @@
+list =["bhopal","rewa","satna","maihar","delhi","amarpatan","bachhara","bela","dev","sougar"]
+
+print(list[0:4])
+print(list[-1:-4])
+
+list.append("indore")
+list.remove("bhopal")
+print(list)
+
+
+a = tuple(list)
+print(a)
+print(type(a))
